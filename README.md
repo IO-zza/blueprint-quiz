@@ -1,4 +1,4 @@
-# 蓝图题库 · 证券投资学
+# 蓝图题库 · 多题库刷题工作台
 
 静态发布目录：https://io-zza.github.io/blueprint-quiz/
 
